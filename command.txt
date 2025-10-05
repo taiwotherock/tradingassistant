@@ -1,0 +1,24 @@
+python3 -m venv env
+source env/bin/activate
+pip list
+
+Windows
+.\env\Scripts\activate
+
+pip install boto3
+pip install Pillow
+pip install dotenv
+pip install web3
+pip install solders
+pip install solana solders aiohttp
+
+
+pip install mysql-connector-python
+
+pip install fastapi uvicorn python-multipart Pillow openai
+
+uvicorn your_script_name:app --reload --host 0.0.0.0 --port 8075
+
+uvicorn fastapi_server:app --reload --host 0.0.0.0 --port 8003
+
+pip install playwright
